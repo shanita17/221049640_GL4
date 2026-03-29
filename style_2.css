@@ -1,0 +1,84 @@
+/* ── General page styling--------------------- */
+body {
+  font-family: Arial, sans-serif;
+  padding: 1em;
+  background-color: #f9f9f9;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5em;
+}
+
+/*-----------------All mandela images (same size everywhere)----------------- */
+img.mandela {
+  width: 100px;
+  height: 100px;
+  object-fit: cover; /* keeps images same size without stretching */
+  cursor: pointer;
+  margin: 5px;
+  border: 3px solid transparent; /* invisible border by default */
+}
+
+/*-----------------The h1 header image should be smaller------------------ */
+h1 img.mandela {
+  width: 60px;
+  height: 60px;
+}
+
+/*----------Pics div – where all images start ---------------------- */
+#pics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  margin-bottom: 1em;
+  min-height: 120px;
+}
+
+/*-------------Favourites fieldset------------------------------ */
+fieldset#favorites {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 10px;
+  background-color: #fff8e1;
+  border: 2px solid #f0c040;
+  min-height: 120px;
+  margin-bottom: 1em;
+  width: fit-content;
+}
+
+fieldset#favorites legend {
+  font-weight: bold;
+  font-size: 1em;
+  color: #333;
+}
+
+/* ---------Counter and confirmation paragraphs (added by JS) -------------- */
+#counter {
+  font-weight: bold;
+  margin-bottom: 0.3em;
+}
+
+#confirmation {
+  color: darkgreen;
+  font-weight: bold;
+  margin-bottom: 0.5em;
+}
+
+/* -------------Actions list ------------------------------------- */
+#actions {
+  list-style-type: disc;
+  padding-left: 1.5em;
+  font-size: 0.9em;
+  color: #333;
+}
+
+#actions li {
+  margin-bottom: 0.3em;
+}

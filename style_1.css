@@ -1,0 +1,40 @@
+body {
+font-family: Arial, sans-serif; 
+padding: 1em;
+}
+
+.column {
+float: left;
+margin-right: 1em;
+}
+ 
+#compare-area {
+clear: left;
+padding-top: 0.5em;
+}
+ 
+#differences li {
+font-family: monospace;
+white-space: pre;
+}
+ 
+.nochange { 
+background-color: #ccffcc;
+}
+ 
+.change {
+background-color: #e5b7b7;
+font-weight: bold;
+}
+ 
+#result {
+list-style-type: disc;
+padding-left: 1.5em;
+}
+ 
+#validation-msg {
+color: red;
+font-weight: bold;
+margin-top: 0.5em;
+clear: left;
+}
